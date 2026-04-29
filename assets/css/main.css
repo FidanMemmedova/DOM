@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 70%;
+    background-color: lightpink;
+    margin: 0 auto;
+
+    height: 100vh;
+    padding: 20px 0px;
+}
+form{
+      text-align: center;
+}
+form input{
+      
+    padding:3px 10px;
+    font-size: 12px;
+    
+}
+form button{
+    background-color: lightskyblue;
+    border: none;
+    border-radius: 10px;
+    font-size: 10px;
+    padding: 5px;
+   height: max-content;
+   cursor: pointer;
+}
+ul{
+    width: 50%;
+    margin: 10px auto;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
